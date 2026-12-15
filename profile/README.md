@@ -1,4 +1,4 @@
-# lsei-tech · 潜元 LatentPrime
+# lsei-tech · 潜元 LatentVerse
 
 **面向具身智能研发的开源仿真开发平台。** 把仿真环境编辑、数据采集、数据标注、模型训练与仿真评测收进同一套系统，一台 Linux + GPU 就能跑完整个闭环。
 
@@ -16,22 +16,22 @@
 ### 上手
 
 ```bash
-git clone https://github.com/lsei-tech/latentprime.git
-cd latentprime
+git clone https://github.com/lsei-tech/latentverse.git
+cd latentverse
 ./scripts/install.sh
 ```
 
 按 `docs/QUICKSTART.md` 执行，30 分钟内建成。
 
-- [快速开始](https://github.com/lsei-tech/latentprime/blob/main/docs/QUICKSTART.md)
-- [版本边界说明](https://github.com/lsei-tech/latentprime/blob/main/docs/SCOPE.md)
-- [常见问题](https://github.com/lsei-tech/latentprime/blob/main/docs/FAQ.md)
+- [快速开始](https://github.com/lsei-tech/latentverse/blob/main/docs/QUICKSTART.md)
+- [版本边界说明](https://github.com/lsei-tech/latentverse/blob/main/docs/SCOPE.md)
+- [常见问题](https://github.com/lsei-tech/latentverse/blob/main/docs/FAQ.md)
 
 ### 关于我们
 
-潜空间具身智能(武汉)科技有限公司 ｜ Apache-2.0 ｜ 商业授权与合作：`lukan@lsei.cn` ｜ 安全问题请按 [SECURITY.md](https://github.com/lsei-tech/latentprime/blob/main/SECURITY.md) 私下报告。
+潜空间具身智能(武汉)科技有限公司 ｜ Apache-2.0 ｜ 商业授权与合作：`lukan@lsei.cn` ｜ 安全问题请按 [SECURITY.md](https://github.com/lsei-tech/latentverse/blob/main/SECURITY.md) 私下报告。
 
 <p align="center">
-  <img src="wechat-official.png" width="160" alt="潜元 LatentPrime 微信公众号"><br>
+  <img src="wechat-official.png" width="160" alt="潜元 LatentVerse 微信公众号"><br>
   <sub>扫码关注微信公众号，获取版本更新与技术动态</sub>
 </p>
